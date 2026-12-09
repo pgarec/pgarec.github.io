@@ -30,7 +30,8 @@ layout: default
 ---
 
 ## Student Supervision
-
+- **Pol Puig** - *Bachelor Thesis, FIB, UPC (Jan 2027)* - Operator-level LLM Autoscaling in the Cloud  
+- **Sonia Castro** - *I2R, FIB, UPC (Jan 2027)* - Towards Predictable GPU Sharing for Multi-LLM Inference   
 - **Marc Font Ruana** - *Bachelor Thesis, FIB, UPC (Sep 2026)* - Cloud-Native Deployment and Orchestration for Efficient LLM Routing   
 - **Marc Romera Peral** - *Bachelor Thesis, FIB, UPC (Mar 2026)* - Efficient language model inference in supercomputing via knowledge distillation, model cascades, and predictive routing
 
