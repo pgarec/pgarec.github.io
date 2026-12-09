@@ -30,6 +30,7 @@ layout: default
 ---
 
 ## Student Supervision
+- **Ethan Cixi** - *Master Thesis, University of Turin (Feb 2027)* - Stateful migration of LLM workloads in the Cloud
 - **Pol Puig** - *Bachelor Thesis, EETAC, UPC (Jan 2027)* - Operator-level LLM Autoscaling in the Cloud  
 - **Sonia Castro** - *I2R, FIB, UPC (Jan 2027)* - Towards Predictable GPU Sharing for Multi-LLM Inference   
 - **Marc Font Ruana** - *Bachelor Thesis, FIB, UPC (Sep 2026)* - Cloud-Native Deployment and Orchestration for Efficient LLM Routing   
