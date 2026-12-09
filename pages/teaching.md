@@ -40,6 +40,9 @@ layout: default
 
 ## Academic Service
 
+**Program committee for:**  
+- *35th Euromicro Conference on Parallel, Distributed and Network-Based Processing* (2027)
+
 **Reviewer for:**  
 - *IEEE Transactions on Parallel and Distributed Systems* (2025)
 - *The Journal of Supercomputing* (2025)  
