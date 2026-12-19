@@ -46,4 +46,3 @@ layout: default
 **Journal reviewer for:**  
 - *IEEE Transactions on Parallel and Distributed Systems* 
 - *The Journal of Supercomputing* 
-- *IEEE Transactions on Parallel and Distributed Systems* 
